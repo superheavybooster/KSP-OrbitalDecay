@@ -1,0 +1,9 @@
+C:\Users\Anton\Downloads\OrbitalDecay\obj\Debug\OrbitalDecay.csproj.AssemblyReference.cache
+C:\Users\Anton\Downloads\OrbitalDecay\obj\Debug\OrbitalDecay.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Anton\Downloads\OrbitalDecay\obj\Debug\OrbitalDecay.AssemblyInfoInputs.cache
+C:\Users\Anton\Downloads\OrbitalDecay\obj\Debug\OrbitalDecay.AssemblyInfo.cs
+C:\Users\Anton\Downloads\OrbitalDecay\obj\Debug\OrbitalDecay.csproj.CoreCompileInputs.cache
+C:\Users\Anton\Downloads\OrbitalDecay\bin\Debug\OrbitalDecay.dll
+C:\Users\Anton\Downloads\OrbitalDecay\bin\Debug\OrbitalDecay.pdb
+C:\Users\Anton\Downloads\OrbitalDecay\obj\Debug\OrbitalDecay.dll
+C:\Users\Anton\Downloads\OrbitalDecay\obj\Debug\OrbitalDecay.pdb
